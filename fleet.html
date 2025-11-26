@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fleet List - Health Umbrella</title>
+    <link rel="stylesheet" href="layout.css">
+</head>
+<body>
+
+    <header id="header-container"></header>
+
+    <main class="main-container">
+        
+        <div class="page-controls">
+            <div class="page-header">
+                <a href="index.html" style="text-decoration:none; color:black; margin-right:10px;">❮</a>
+                <span class="page-title">List of ambulance</span>
+            </div>
+            <select class="date-filter">
+                <option>Today</option>
+                <option>Tomorrow</option>
+            </select>
+        </div>
+
+        <div class="driver-grid">
+            
+            <div class="amb-card" onclick="location.href='fleet-details.html'" style="cursor: pointer;">
+                <div class="amb-top">
+                    <div class="amb-img-box">
+                        <img src="https://cdn-icons-png.flaticon.com/512/2893/2893046.png" alt="Ambulance" class="amb-icon">
+                    </div>
+                    <div class="amb-info">
+                        <h4 class="amb-title">Advanced Life Support</h4>
+                        <span class="amb-sub">Small ( Omni, etc )</span>
+                    </div>
+                </div>
+                <div class="amb-details-row">
+                    <span><strong>ID :</strong> AMB01</span>
+                    <span><strong>Vehicle :</strong> TN05D2541</span>
+                </div>
+                <div class="assigned-driver-row">
+                    <div class="driver-profile-box">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Driver" class="driver-thumb">
+                        <div class="driver-info">
+                            <h4>Selva Kumar</h4>
+                            <p>ID no : AK0215</p>
+                        </div>
+                    </div>
+                    <div class="menu-container">
+                        <button class="kebab-btn" onclick="toggleMenu(this); event.stopPropagation();">⋮</button>
+                        <div class="dropdown-menu">
+                            <a href="#" class="menu-item" onclick="openDriverModal(); event.stopPropagation(); return false;">Change Driver</a>
+                            <a href="#" class="menu-item text-danger" onclick="event.stopPropagation();">Remove Driver</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="amb-card" onclick="location.href='fleet-details.html'" style="cursor: pointer;">
+                <div class="amb-top">
+                    <div class="amb-img-box">
+                        <img src="https://cdn-icons-png.flaticon.com/512/2893/2893046.png" alt="Ambulance" class="amb-icon">
+                    </div>
+                    <div class="amb-info">
+                        <h4 class="amb-title">Basic Life Support</h4>
+                        <span class="amb-sub">Big ( Traveler, etc )</span>
+                    </div>
+                </div>
+                <div class="amb-details-row">
+                    <span><strong>ID :</strong> AMB02</span>
+                    <span><strong>Vehicle :</strong> TN01X9999</span>
+                </div>
+                <button class="btn-select" onclick="openDriverModal(); event.stopPropagation();">Assign Driver</button>
+            </div>
+
+             <div class="amb-card" onclick="location.href='fleet-details.html'" style="cursor: pointer;">
+                <div class="amb-top">
+                    <div class="amb-img-box">
+                        <img src="https://cdn-icons-png.flaticon.com/512/2893/2893046.png" alt="Ambulance" class="amb-icon">
+                    </div>
+                    <div class="amb-info">
+                        <h4 class="amb-title">Advanced Life Support</h4>
+                        <span class="amb-sub">Small ( Omni, etc )</span>
+                    </div>
+                </div>
+                <div class="amb-details-row">
+                    <span><strong>ID :</strong> AMB03</span>
+                    <span><strong>Vehicle :</strong> TN05D1234</span>
+                </div>
+                <button class="btn-select" onclick="openDriverModal(); event.stopPropagation();">Assign Driver</button>
+            </div>
+
+        </div>
+    </main>
+
+    <div id="navbar-container"></div>
+
+    <div id="driver-modal" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Select Driver</h3>
+                <span class="close-modal" onclick="closeDriverModal()">×</span>
+            </div>
+            <div class="modal-search">
+                <input type="text" placeholder="Search driver name or ID..." class="search-input">
+            </div>
+            <div class="modal-list">
+                <div class="driver-list-item">
+                    <div class="driver-profile-box">
+                        <img src="https://randomuser.me/api/portraits/men/11.jpg" alt="Driver" class="driver-thumb">
+                        <div class="driver-info"><h4>Ramesh Babu</h4><p>ID: AK0220</p></div>
+                    </div>
+                    <button class="btn-assign-small" onclick="assignAndClose()">Assign</button>
+                </div>
+                <div class="driver-list-item">
+                    <div class="driver-profile-box">
+                        <img src="https://randomuser.me/api/portraits/men/44.jpg" alt="Driver" class="driver-thumb">
+                        <div class="driver-info"><h4>Karthik Raj</h4><p>ID: AK0221</p></div>
+                    </div>
+                    <button class="btn-assign-small" onclick="assignAndClose()">Assign</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="layout.js"></script>
+
+    <script>
+        function toggleMenu(btn) {
+            document.querySelectorAll('.dropdown-menu').forEach(menu => {
+                if(menu !== btn.nextElementSibling) menu.style.display = 'none';
+            });
+            const menu = btn.nextElementSibling;
+            menu.style.display = (menu.style.display === 'block') ? 'none' : 'block';
+            // event.stopPropagation(); // This is handled inline in the HTML now
+        }
+
+        document.addEventListener('click', function(event) {
+            document.querySelectorAll('.dropdown-menu').forEach(menu => menu.style.display = 'none');
+        });
+
+        const modal = document.getElementById('driver-modal');
+        function openDriverModal() { modal.style.display = 'flex'; }
+        function closeDriverModal() { modal.style.display = 'none'; }
+        function assignAndClose() { closeDriverModal(); }
+        modal.addEventListener('click', function(e) { if (e.target === modal) closeDriverModal(); });
+    </script>
+</body>
+</html>

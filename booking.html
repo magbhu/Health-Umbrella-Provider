@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookings - Health Umbrella</title>
+    <link rel="stylesheet" href="layout.css">
+</head>
+<body>
+
+    <header id="header-container"></header>
+
+    <main class="main-container">
+        
+        <div class="page-controls">
+            <div class="page-header">
+                <a href="index.html" style="text-decoration:none; color:black; margin-right:10px;">❮</a>
+                <span class="page-title">Booking list</span>
+            </div>
+            <select class="date-filter">
+                <option>Today</option>
+                <option>Yesterday</option>
+            </select>
+        </div>
+
+        <div class="tab-header">
+            <button class="tab-btn active" onclick="openTab(event, 'tab-current')">Current Bookings</button>
+            <button class="tab-btn" onclick="openTab(event, 'tab-schedule')">Schedule Bookings</button>
+            <button class="tab-btn" onclick="openTab(event, 'tab-emergency')">Emergency Bookings</button>
+        </div>
+
+        <div id="tab-current" class="tab-content active driver-grid">
+            
+            <a href="booking-details.html" class="booking-card card-link">
+                <div class="bk-header">
+                    <div class="bk-header-left">
+                        <img src="https://cdn-icons-png.flaticon.com/512/2893/2893046.png" alt="Ambulance" class="bk-img">
+                        <div>
+                            <div class="bk-id">Booking Id : JHDX44</div>
+                            <div class="bk-type">Small ( Omni, etc )</div>
+                        </div>
+                    </div>
+                    <span class="tag emergency">Emergency</span>
+                </div>
+
+                <div class="location-section">
+                    <div class="loc-row">
+                        <i class="marker-icon">📍</i>
+                        <span><strong>Pickup :</strong> No 3/1, 1 Street west mambalam chennai -33</span>
+                    </div>
+                    <div class="loc-row">
+                        <i class="marker-icon" style="opacity: 0.6">📍</i>
+                        <span><strong>Drop :</strong> No 3/1, 1 Street vyasrapadi chennai -33</span>
+                    </div>
+                </div>
+
+                <div class="customer-details">
+                    <div><span class="cust-label">Name :</span> Jeswanth Kumar</div>
+                    <div><span class="cust-label">Contact :</span> 934566547</div>
+                    <div><span class="cust-label">Date :</span> 09/04/2025</div>
+                    <div><span class="cust-label">Time :</span> 05 : 10 PM</div>
+                </div>
+
+                <div class="booking-footer">
+                    <span class="total-label">Total Amount</span>
+                    <span class="total-amount">₹ 1,800</span>
+                </div>
+            </a>
+            <a href="booking-details.html" class="booking-card card-link">
+                <div class="bk-header">
+                    <div class="bk-header-left">
+                        <img src="https://cdn-icons-png.flaticon.com/512/2893/2893046.png" alt="Ambulance" class="bk-img">
+                        <div>
+                            <div class="bk-id">Booking Id : JHDX45</div>
+                            <div class="bk-type">Small ( Omni, etc )</div>
+                        </div>
+                    </div>
+                    <span class="tag emergency">Emergency</span>
+                </div>
+                <div class="location-section">
+                    <div class="loc-row"><i class="marker-icon">📍</i><span><strong>Pickup :</strong> Anna Nagar Tower</span></div>
+                    <div class="loc-row"><i class="marker-icon" style="opacity: 0.6">📍</i><span><strong>Drop :</strong> Apollo Hospital, Greams Rd</span></div>
+                </div>
+                <div class="customer-details">
+                    <div><span class="cust-label">Name :</span> Priya Sharma</div>
+                    <div><span class="cust-label">Contact :</span> 9876543210</div>
+                    <div><span class="cust-label">Date :</span> 09/04/2025</div>
+                    <div><span class="cust-label">Time :</span> 06 : 30 PM</div>
+                </div>
+                <div class="booking-footer">
+                    <span class="total-label">Total Amount</span>
+                    <span class="total-amount">₹ 2,500</span>
+                </div>
+            </a>
+        </div>
+
+
+        <div id="tab-schedule" class="tab-content driver-grid">
+             
+            <a href="booking-details.html" class="booking-card card-link">
+                <div class="bk-header">
+                    <div class="bk-header-left">
+                        <img src="https://cdn-icons-png.flaticon.com/512/2893/2893046.png" alt="Ambulance" class="bk-img">
+                        <div>
+                            <div class="bk-id">Booking Id : JHDX44</div>
+                            <div class="bk-type">Small ( Omni, etc )</div>
+                        </div>
+                    </div>
+                    <span class="tag schedule">Schedule Book</span>
+                </div>
+
+                <div class="driver-assigned-section">
+                    <div class="driver-profile-box">
+                        <img src="https://via.placeholder.com/50" alt="Driver" class="driver-thumb">
+                        <div class="driver-info">
+                            <h4>Selva Kumar</h4>
+                            <p>ID no : AK0215</p>
+                        </div>
+                    </div>
+                    <div class="driver-tags-right">
+                        <span class="tag driver-id">AM01D2313</span>
+                    </div>
+                </div>
+
+                <div class="location-section">
+                    <div class="loc-row"><i class="marker-icon">📍</i><span><strong>Pickup :</strong> No 3/1, 1 Street west mambalam chennai -33</span></div>
+                    <div class="loc-row"><i class="marker-icon" style="opacity: 0.6">📍</i><span><strong>Drop :</strong> No 3/1, 1 Street vyasrapadi chennai -33</span></div>
+                </div>
+
+                <div class="customer-details">
+                    <div><span class="cust-label">Name :</span> Jeswanth Kumar</div>
+                    <div><span class="cust-label">Contact :</span> 934566547</div>
+                    <div><span class="cust-label">Date :</span> 05/04/2025</div>
+                    <div><span class="cust-label">Time :</span> 10 : 00 AM</div>
+                </div>
+
+                <div class="booking-footer">
+                    <span class="total-label">Total Amount</span>
+                    <span class="total-amount">₹ 1,800</span>
+                </div>
+            </a>
+
+            <a href="booking-details.html" class="booking-card card-link">
+                <div class="bk-header">
+                    <div class="bk-header-left">
+                        <img src="https://cdn-icons-png.flaticon.com/512/2893/2893046.png" alt="Ambulance" class="bk-img">
+                        <div>
+                            <div class="bk-id">Booking Id : JHDX44</div>
+                            <div class="bk-type">Small ( Omni, etc )</div>
+                        </div>
+                    </div>
+                    <span class="tag schedule">Schedule Book</span>
+                </div>
+
+                <div class="driver-assigned-section">
+                    <div class="driver-profile-box">
+                        <img src="https://via.placeholder.com/50" alt="Driver" class="driver-thumb">
+                        <div class="driver-info">
+                            <h4>Selva Kumar</h4>
+                            <p>ID no : AK0215</p>
+                        </div>
+                    </div>
+                    <div class="driver-tags-right">
+                        <span class="tag driver-id">AM01D2313</span>
+                        <span class="tag status-arrival">Arrival Driver</span>
+                    </div>
+                </div>
+
+                <div class="location-section">
+                    <div class="loc-row"><i class="marker-icon">📍</i><span><strong>Pickup :</strong> No 3/1, 1 Street west mambalam chennai -33</span></div>
+                    <div class="loc-row"><i class="marker-icon" style="opacity: 0.6">📍</i><span><strong>Drop :</strong> No 3/1, 1 Street vyasrapadi chennai -33</span></div>
+                </div>
+
+                <div class="booking-footer">
+                    <span class="total-label">Total Amount</span>
+                    <span class="total-amount">₹ 1,800</span>
+                </div>
+            </a>
+
+        </div>
+
+
+        <div id="tab-emergency" class="tab-content driver-grid">
+            
+            <a href="booking-details.html" class="booking-card card-link">
+                <div class="bk-header">
+                    <div class="bk-header-left">
+                        <img src="https://cdn-icons-png.flaticon.com/512/2893/2893046.png" alt="Ambulance" class="bk-img">
+                        <div>
+                            <div class="bk-id">Booking Id : EM-999</div>
+                            <div class="bk-type">Advanced Life Support</div>
+                        </div>
+                    </div>
+                    <span class="tag emergency">Emergency Book</span>
+                </div>
+
+                <div class="location-section">
+                    <div class="loc-row"><i class="marker-icon">📍</i><span><strong>Pickup :</strong> Accident Spot, OMR Road</span></div>
+                    <div class="loc-row"><i class="marker-icon" style="opacity: 0.6">📍</i><span><strong>Drop :</strong> Chettinad Health City</span></div>
+                </div>
+
+                <div class="customer-details">
+                    <div><span class="cust-label">Name :</span> Unknown (By Bystander)</div>
+                    <div><span class="cust-label">Contact :</span> 9887766554</div>
+                    <div><span class="cust-label">Date :</span> Today</div>
+                    <div><span class="cust-label">Time :</span> NOW</div>
+                </div>
+
+                <div class="booking-footer">
+                    <span class="total-label">Estimated Amount</span>
+                    <span class="total-amount">₹ 4,500</span>
+                </div>
+            </a>
+        </div>
+
+    </main>
+
+    <div id="navbar-container"></div>
+
+    <script src="layout.js"></script>
+
+    <script>
+        function openTab(evt, tabName) {
+            var i, tabcontent, tablinks;
+            tabcontent = document.getElementsByClassName("tab-content");
+            for (i = 0; i < tabcontent.length; i++) {
+                tabcontent[i].classList.remove("active");
+            }
+            tablinks = document.getElementsByClassName("tab-btn");
+            for (i = 0; i < tablinks.length; i++) {
+                tablinks[i].classList.remove("active");
+            }
+            document.getElementById(tabName).classList.add("active");
+            evt.currentTarget.classList.add("active");
+        }
+    </script>
+
+</body>
+</html>

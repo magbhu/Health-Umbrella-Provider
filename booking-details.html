@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Details - Health Umbrella</title>
+    <link rel="stylesheet" href="layout.css">
+</head>
+<body>
+
+    <header id="header-container"></header>
+
+    <main class="main-container" style="background: #fff;"> <div class="page-controls" style="border-bottom: 1px solid #eee; padding-bottom: 15px;">
+            <div class="page-header">
+                <a href="booking.html" style="text-decoration:none; color:black; margin-right:10px; font-size: 1.2rem;">❮</a>
+                <span class="page-title">Booking Details</span>
+            </div>
+        </div>
+
+        <div class="bd-section bd-driver-row">
+            <div class="driver-profile-box">
+                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Driver" class="driver-thumb big">
+                <div class="driver-info">
+                    <h4 style="font-size: 1.1rem;">Selva Kumar</h4>
+                    <p>ID no : AK0215</p>
+                </div>
+            </div>
+            <a href="tel:+919876543210" class="call-driver-btn">
+                <i class="icon">📞</i>
+                <span>Call Customer</span>
+            </a>
+        </div>
+
+        <div class="bd-section bd-basic-info dashed-bottom">
+            <div class="bk-header-left">
+                <img src="https://cdn-icons-png.flaticon.com/512/2893/2893046.png" alt="Ambulance" class="bk-img">
+                <div>
+                    <div class="bk-id">Booking Id : JHDX44</div>
+                    <div class="bk-type">Small ( Omni, etc )</div>
+                </div>
+            </div>
+            <span class="tag driver-id">AM01D2313</span>
+        </div>
+
+        <div class="bd-section timeline-section dashed-bottom">
+            
+            <div class="timeline-item">
+                <div class="tl-icon-container">
+                    <i class="marker-icon">📍</i>
+                    <div class="tl-line"></div>
+                </div>
+                <div class="tl-content">
+                    <span class="tl-label">Pickup</span>
+                    <p class="tl-address">NO 3/1, 1 Street west mambalam chennai -33</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="tl-icon-container">
+                    <i class="marker-icon">📍</i>
+                    <div class="tl-line"></div>
+                </div>
+                <div class="tl-content">
+                    <span class="tl-label">Drop</span>
+                    <p class="tl-address">NO 3/1, 1 Street vyasrapadi chennai -33</p>
+                </div>
+            </div>
+
+             <div class="timeline-item">
+                <div class="tl-icon-container">
+                    <i class="marker-icon">📍</i>
+                    </div>
+                <div class="tl-content">
+                    <span class="tl-label">Changed Drop Location ( User )</span>
+                    <p class="tl-address">NO 3/1, 1 Street vyasrapadi chennai -33</p>
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class="bd-section dashed-bottom">
+            <h4 class="bd-section-title">Booking Date & Time</h4>
+            <div class="bd-data-row">
+                <span class="bd-label">Booking Date</span>
+                <span class="bd-separator">:</span>
+                <span class="bd-value">21/03/2025</span>
+            </div>
+            <div class="bd-data-row">
+                <span class="bd-label">Booking Time</span>
+                <span class="bd-separator">:</span>
+                <span class="bd-value">05:30 PM</span>
+            </div>
+        </div>
+
+        <div class="bd-section dashed-bottom">
+            <h4 class="bd-section-title">Customer Details</h4>
+            <div class="bd-data-row">
+                <span class="bd-label">Name</span>
+                <span class="bd-separator">:</span>
+                <span class="bd-value">Selva Kumar</span>
+            </div>
+            <div class="bd-data-row">
+                <span class="bd-label">Mobile Number</span>
+                <span class="bd-separator">:</span>
+                <span class="bd-value">9345665447</span>
+            </div>
+        </div>
+
+        <div class="bd-section">
+            <h4 class="bd-section-title">Additional Charges</h4>
+            <div class="bd-data-row price-row">
+                <span class="bd-label" style="flex:1;">Charges for patient assistance</span>
+                <span class="bd-value price">₹ 350</span>
+            </div>
+        </div>
+
+        <div class="emergency-banner">
+            <h4 style="color:white; margin-bottom: 5px;">Call customer care incase of any emergency</h4>
+            <p style="color:rgba(255,255,255,0.7); font-size: 0.8rem; margin-bottom: 15px;">Press the call button if there's an Query or Complains</p>
+            <a href="tel:108" class="emergency-btn">
+                <i>📞</i> Emergency
+            </a>
+        </div>
+
+        <div class="bd-section pt-20">
+            <h4 class="bd-section-title">Price Details</h4>
+            
+            <div class="price-list">
+                <div class="bd-data-row price-row">
+                    <span class="bd-label flex-grow">Ambulance Cost</span>
+                    <span class="bd-value price">₹ 1,500</span>
+                </div>
+                <div class="bd-data-row price-row">
+                    <span class="bd-label flex-grow">Fee for Changing Drop Location</span>
+                    <span class="bd-value price">₹ 1,000</span>
+                </div>
+                <div class="bd-data-row price-row">
+                    <span class="bd-label flex-grow">Additional charges for patient assistance</span>
+                    <span class="bd-value price">₹ 350</span>
+                </div>
+            </div>
+
+            <div class="bd-total-row">
+                <span class="total-label">Total Price</span>
+                <span class="total-amount">₹ 2,850</span>
+            </div>
+        </div>
+
+    </main>
+
+    <div id="navbar-container"></div>
+
+    <script src="layout.js"></script>
+</body>
+</html>

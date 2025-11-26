@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Health Umbrella</title>
+    <link rel="stylesheet" href="layout.css">
+    <style>
+        /* Specific override to hide the desktop logo in the header on this page
+           because the design shows a big "Total Earnings" card instead */
+        @media (max-width: 900px) {
+            .mobile-logo-container { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <header id="header-container"></header>
+
+    <main class="main-container">
+        
+        <div class="earnings-card">
+            <div class="earn-label">Total Earnings</div>
+            <div class="earn-amount">₹ 1,800.00</div>
+            </div>
+
+        <div class="search-container mt-20">
+            <span class="search-icon">🔍</span>
+            <input type="text" class="dash-search" placeholder="Search for what you need">
+        </div>
+
+        <div class="action-banner-container mt-20">
+            <div class="action-banner orange-bg">
+                <h4>Assign Ambulance to Driver</h4>
+                <p>Easily connect available ambulances with drivers for fast service.</p>
+                <a href="fleet.html" class="action-btn purple-btn">Assign Now</a>
+            </div>
+
+            <div class="action-banner blue-bg">
+                <h4>Add your Area Coverage</h4>
+                <p>You can proceed with Schedule Booking only after completing Area Coverage.</p>
+                <a href="profile.html" class="action-btn purple-btn">Area Coverage</a>
+            </div>
+        </div>
+
+        <div class="section-header mt-20">
+            <h3>Booking List</h3>
+            <div class="carousel-dots">
+                <span class="dot active"></span><span class="dot"></span>
+            </div>
+        </div>
+
+        <a href="booking-details.html" class="booking-card card-link">
+            <div class="bk-header">
+                <div class="bk-header-left">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2893/2893046.png" alt="Ambulance" class="bk-img">
+                    <div>
+                        <div class="bk-id">Booking Id : JHDX44</div>
+                        <div class="bk-type">Small ( Omni, etc )</div>
+                    </div>
+                </div>
+                <span class="tag emergency">Emergency</span>
+            </div>
+            <div class="location-section" style="padding: 10px 0;">
+                <div class="loc-row"><i class="marker-icon">📍</i><span>No 3/1, 1 Street west mambalam...</span></div>
+                <div class="loc-row"><i class="marker-icon" style="opacity:0.6">📍</i><span>No 3/1, 1 Street vyasrapadi...</span></div>
+            </div>
+            <div class="booking-footer" style="padding-top: 10px;">
+                <span class="total-label">Total Amount</span>
+                <span class="total-amount">₹ 1,800</span>
+            </div>
+        </a>
+
+
+        <div class="section-header mt-20">
+            <h3>Top Performance Driver</h3>
+        </div>
+
+        <div class="perf-driver-card">
+            <div class="perf-header">
+                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Driver" class="perf-img">
+                <div class="perf-info">
+                    <h4>Selva Kumar</h4>
+                    <p>ID no : AK0215</p>
+                </div>
+            </div>
+            <div class="perf-stats-row">
+                <div class="stat-box pink">
+                    <span class="stat-label">Total Booking</span>
+                    <span class="stat-val">154</span>
+                </div>
+                <div class="stat-box orange">
+                    <span class="stat-label">Total Earnings</span>
+                    <span class="stat-val">25k</span>
+                </div>
+                <div class="stat-box blue">
+                    <span class="stat-label">Patients Rating</span>
+                    <span class="stat-val">★ 4.5</span>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="section-header mt-20">
+            <h3>Your Driver list</h3>
+            <a href="driverlist.html" class="see-all">See all</a>
+        </div>
+        
+        <div class="driver-grid">
+            <div class="driver-card">
+                <div class="card-top">
+                    <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Driver" class="driver-img" style="height: 140px;">
+                    <div class="status-badge"><span class="status-dot"></span> ON DUTY</div>
+                </div>
+                <div class="card-info">
+                    <div class="driver-name-row"><span class="driver-name">Dr. Dinesh</span> <span class="rating">★ 4.5</span></div>
+                    <a href="driver-details.html" class="btn-select" style="text-align:center; display:block; text-decoration:none; padding:8px;">View Details</a>
+                </div>
+            </div>
+            <div class="driver-card">
+                <div class="card-top">
+                    <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="Driver" class="driver-img" style="height: 140px;">
+                    <div class="status-badge"><span class="status-dot"></span> ON DUTY</div>
+                </div>
+                <div class="card-info">
+                    <div class="driver-name-row"><span class="driver-name">Ramesh</span> <span class="rating">★ 4.2</span></div>
+                    <a href="driver-details.html" class="btn-select" style="text-align:center; display:block; text-decoration:none; padding:8px;">View Details</a>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="section-header mt-20">
+            <h3>Transactions</h3>
+            <a href="#" class="see-all">See all</a>
+        </div>
+
+        <div class="transaction-list">
+            
+            <div class="trans-item">
+                <div class="trans-left">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2893/2893046.png" class="trans-icon-img">
+                    <div>
+                        <div class="trans-title">Booking Id : JHDX44</div>
+                        <div class="trans-sub">Small ( Omni, etc )</div>
+                    </div>
+                </div>
+                <button class="trans-btn-small">View Details</button>
+            </div>
+            <div class="trans-details-row dashed-bottom">
+                <span>Booking Amount : <strong>₹ 1,500</strong></span>
+                <span>Commission : <strong>- ₹ 300</strong></span>
+            </div>
+
+            <div class="trans-item mt-20">
+                <div class="trans-left">
+                    <span class="trans-icon-box">👛</span>
+                    <div>
+                        <div class="trans-title">Deposit in Wallet</div>
+                        <div class="trans-sub">Type : By user</div>
+                    </div>
+                </div>
+                <div class="trans-amount positive">₹ 1,750</div>
+            </div>
+
+            <div class="trans-item mt-20">
+                <div class="trans-left">
+                    <span class="trans-icon-box">🏦</span>
+                    <div>
+                        <div class="trans-title">Withdraw Request</div>
+                        <div class="trans-sub">Payment Status : <span class="text-success">Amount Transferred</span></div>
+                    </div>
+                </div>
+                <div class="trans-amount">₹ 1,000</div>
+            </div>
+
+            <div class="trans-item mt-20">
+                <div class="trans-left">
+                    <span class="trans-icon-box">🏦</span>
+                    <div>
+                        <div class="trans-title">Withdraw Request</div>
+                        <div class="trans-sub">Payment Status : <span class="text-danger">Amount Pending</span></div>
+                    </div>
+                </div>
+                <div class="trans-amount">₹ 1,000</div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <div id="navbar-container"></div>
+
+    <script src="layout.js"></script>
+</body>
+</html>
